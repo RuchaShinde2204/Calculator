@@ -9,3 +9,22 @@ function addNumbers(){
     document.getElementById("result").innerHTML = "Result: " + sum;
 
 }
+function subtractNumbers() {
+
+    let num1 = Number(document.getElementById("num1").value);
+    let num2 = Number(document.getElementById("num2").value);
+
+    let difference = num1 - num2;
+
+    document.getElementById("result").innerHTML = "Result: " + difference;
+}
+
+function modulusNumbers() {
+
+    let num1 = Number(document.getElementById("num1").value);
+    let num2 = Number(document.getElementById("num2").value);
+
+    let mod = num1 % num2;
+
+    document.getElementById("result").innerHTML = "Result: " + mod;
+}
