@@ -86,6 +86,7 @@ function percentageNumbers() {
     document.getElementById("result").innerHTML = "Result: " + percentage;
 
     addToHistory(num1 + " % " + num2 + " = " + mod);
+    addToHistory(num1 + " % of" + num2 + " = " + percentage);
 }
 
 // Clear History
@@ -93,3 +94,4 @@ function clearHistory() {
     historyList = [];
     document.getElementById("history").innerHTML = "";
 }
+
