@@ -15,18 +15,29 @@
 
         <input type="number" id="num2" placeholder="Enter Second Number">
 
+        <br><br>
+
         <button onclick="addNumbers()">Add</button>
-        <button onclick="subtractNumbers()">Subtraction</button>
+        <button onclick="subtractNumbers()">Subtract</button>
+        <button onclick="multiplyNumbers()">Multiply</button>
+        <button onclick="divideNumbers()">Divide</button>
         <button onclick="modulusNumbers()">Modulus</button>
-        <button class="divide-btn" onclick="divideNumbers()">Divide</button>
 
         <button onclick="multiplyNumbers()">Multiply</button>
+        <button class="percentage-btn" onclick="percentageNumbers()">Percentage</button>
+        <h3 id="result">Result:</h3>
 
-        <h3 id="result">Result: </h3>
+        <hr>
+
+        <h3>Calculation History</h3>
+
+        <ul id="history"></ul>
+
+        <button onclick="clearHistory()">Clear History</button>
+
     </div>
 
     <script src="script.js"></script>
 
 </body>
-</html> 
-
+</html>
