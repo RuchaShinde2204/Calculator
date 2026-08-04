@@ -75,6 +75,15 @@ function modulusNumbers() {
     let mod = num1 % num2;
 
     document.getElementById("result").innerHTML = "Result: " + mod;
+}
+
+function percentageNumbers() {
+    let num1 = Number(document.getElementById("num1").value);
+    let num2 = Number(document.getElementById("num2").value);
+
+    let percentage = (num1 / 100) * num2;
+
+    document.getElementById("result").innerHTML = "Result: " + percentage;
 
     addToHistory(num1 + " % " + num2 + " = " + mod);
 }
