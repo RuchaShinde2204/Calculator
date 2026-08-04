@@ -41,3 +41,11 @@ button:hover{
 }
 
 
+.percentage-btn {
+    background: orange;
+    color: white;
+}
+
+.percentage-btn:hover {
+    background: darkorange;
+}
