@@ -47,3 +47,4 @@ function modulusNumbers() {
 
     document.getElementById("result").innerHTML = "Result: " + mod;
 }
+
