@@ -72,11 +72,21 @@ function modulusNumbers() {
     let num1 = Number(document.getElementById("num1").value);
     let num2 = Number(document.getElementById("num2").value);
 
+    // Hotfix: Prevent modulus by zero
+    if (num2 === 0) {
+        document.getElementById("result").innerHTML = "Result: Cannot perform modulus by zero!";
+        addToHistory(num1 + " % " + num2 + " = Error");
+        return;
+    }
+
     let mod = num1 % num2;
 
     document.getElementById("result").innerHTML = "Result: " + mod;
+
+    addToHistory(num1 + " % " + num2 + " = " + mod);
 }
 
+// Percentage
 function percentageNumbers() {
     let num1 = Number(document.getElementById("num1").value);
     let num2 = Number(document.getElementById("num2").value);
@@ -85,8 +95,7 @@ function percentageNumbers() {
 
     document.getElementById("result").innerHTML = "Result: " + percentage;
 
-    addToHistory(num1 + " % " + num2 + " = " + mod);
-    addToHistory(num1 + " % of" + num2 + " = " + percentage);
+    addToHistory(num1 + "% of " + num2 + " = " + percentage);
 }
 
 // Clear History
@@ -94,4 +103,3 @@ function clearHistory() {
     historyList = [];
     document.getElementById("history").innerHTML = "";
 }
-
